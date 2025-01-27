@@ -97,7 +97,7 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 - [November 2, 2021](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-November-2,-2021)
 
 #### October 2021
-- [[MeetingMinutes/19Oct2021|October 19, 2021]]
+- [October 19, 2021](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-October-19,-2021)
 - [[MeetingMinutes/05Oct2021|October 5, 2021]]
 
 #### September 2021
