@@ -32,7 +32,7 @@
 - Progress to date - To follow after Group Schemes.
  
 #### New Business
-- NIST Workshop was held in late September, there have been no outputs at this stage that have been made public. Link to the workshop which include Videos and abstracts of Selected Presentations is at [[https://csrc.nist.gov/events/2023/mpts2023|MPTS 2023: NIST Workshop on Multi-party Threshold Schemes 2023]]
+- NIST Workshop was held in late September, there have been no outputs at this stage that have been made public. Link to the workshop which include Videos and abstracts of Selected Presentations is at [MPTS 2023: NIST Workshop on Multi-party Threshold Schemes 2023](https://csrc.nist.gov/events/2023/mpts2023)
 
 #### Next Meeting
 - Next meeting Tuesday, January 9
