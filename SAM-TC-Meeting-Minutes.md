@@ -26,7 +26,7 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 - [April 16, 2024](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-April-16,-2024)
 
 #### January 2024
-- [[MeetingMinutes20240123|January 23, 2024]]
+- [January 23, 2024](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-January-23,-2024)
 
 <br>
 
