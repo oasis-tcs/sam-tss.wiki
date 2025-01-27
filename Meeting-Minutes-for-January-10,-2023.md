@@ -8,7 +8,6 @@
 #### Proposed agenda
 - Roll call
 - Review / approval of the agenda
-- Review / approval of the agenda
 - Approve Minutes (November 29, 2022)
 - TC Work Items
   - Group Schemes
