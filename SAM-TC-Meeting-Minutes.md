@@ -51,7 +51,7 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 - [March 21, 2023](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-March-21,-2023)
 
 #### February 2023
-- [February 07, 2023](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-February-7,-2023)
+- [February 7, 2023](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-February-7,-2023)
 
 #### January 2023
 - [January 10, 2023](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-January-10,-2023)
@@ -63,10 +63,10 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 - [November 29, 2022](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-November-29,-2022)
 
 #### October 2022
-- [October 04, 2022](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-October-4,-2022)
+- [October 4, 2022](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-October-4,-2022)
 
 #### September 2022
-- [September 06, 2022](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-September-6,-2022)
+- [September 6, 2022](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-September-6,-2022)
 
 #### July 2022
 - [July 26, 2022](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-July-26,-2022)
