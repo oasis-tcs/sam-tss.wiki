@@ -19,6 +19,10 @@
 #### Motion to approve Agenda
 - Tim H moved, Tim C seconded. No objections, abstentions or comments. Agenda approved.
 
+#### Motion to approve Minutes
+- Minutes posted for [August 10, 2021]()
+- Tim H moved, Tim C seconded. No objections, abstentions or comments. Minutes approved.
+
 #### Threshold Sharing Scheme - CS02 published
 - Tony noted that CS02 had been published to the main document area but not posted on the documents area of the workspace.
 - https://docs.oasis-open.org/sam/sam-tss/v1.0/cs02/
