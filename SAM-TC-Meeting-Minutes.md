@@ -10,7 +10,7 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 
 ## 2024
 #### December 2024
-- [December 10, 2024]
+- [December 10, 2024](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-December-10,-2024)
 
 #### October 2024
 - [October 15, 2024]
