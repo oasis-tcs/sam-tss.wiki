@@ -33,7 +33,7 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 ## 2023
 #### November 2023
 - [November 28, 2023](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-November-28,-2023)
-- [[MeetingMinutes20231114|November 14, 2023]]
+- [November 14, 2023](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-November-14,-2023)
 
 #### September 2023
 - [[MeetingMinutes20230919|September 19, 2023]]
