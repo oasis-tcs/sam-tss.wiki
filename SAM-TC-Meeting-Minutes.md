@@ -54,7 +54,7 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 - [February 07, 2023](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-February-7,-2023)
 
 #### January 2023
-- [[MeetingMinutes20230110|January 10, 2023]]
+- [January 10, 2023](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-January-10,-2023)
  
  <br>
  
