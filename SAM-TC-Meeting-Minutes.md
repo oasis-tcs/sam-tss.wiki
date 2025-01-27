@@ -13,17 +13,17 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 - [December 10, 2024]
 
 #### October 2024
-15 October 2024
+- [October 15, 2024]
 
 #### August 2024
-- 20 August 2024
-- 6 August 2024
+- [August 20, 2024]
+- [August 6, 2024]
 
 #### June 2024
-- 25 June 2024
+- [June 25, 2024]
 
 #### April 2024
-- 16 April 2024
+- [April 16, 2024]
 
 #### January 2024
 - [[MeetingMinutes20240123|January 23, 2024]]
