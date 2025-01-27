@@ -21,7 +21,7 @@
 - Tim C moved, Tony C seconded. No objections, abstentions or comments. Agenda approved.
 
 #### Motion to Approve Minutes
-- Minutes posted for [[https://wiki.oasis-open.org/sam/MeetingMinutes20230919|September 19, 2023]]
+- Minutes posted for [September 19, 2023](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-September-19,-2023)
 - Tim C moved, Tony C seconded.  No objections, abstentions or comments. Minutes approved.
 
 #### TC Work Items
