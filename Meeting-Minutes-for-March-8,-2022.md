@@ -2,7 +2,7 @@
 - Greg S taking minutes.
 
 #### Roll Call
-- Roll call (Greg S) - quorum reached
+- Roll call (Tim C) - quorum reached
 - Attendance noted in KAVI
 
 #### Proposed agenda
@@ -30,7 +30,7 @@
 #### New Business
 - Tim H presentation for additional work items to be considered by the committee - [Secret Management](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=67529&wg_id=f558f890-ed29-497a-a68c-018dc7d3f411).
 - Discussion re Mnemonic Codes
-- Judy F raised the NIST standardisation process and noted that that process has continued and we may be behind the edge on that issue.
+- Judy F raised the NIST standardization process and noted that that process has continued and we may be behind the edge on that issue.
 - Tim C raised that we should push on with the Group Schemes and look at volunteers for this.
 
 #### Next meeting
