@@ -21,7 +21,7 @@
 - Tim H moved, Gerry S seconded. No objections, abstentions or comments. Agenda approved.
 
 #### Motion to approve Minutes
-- Minutes posted for [[https://wiki.oasis-open.org/sam/MeetingMinutes/22Feb2022]]
+- Minutes posted for [February 22, 2022](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-February-22,-2022)
 - Greg S moved, Tim H seconded.  No objections, abstentions or comments. Minutes approved.
 
 #### Quick update on the "call for consent" ballot
