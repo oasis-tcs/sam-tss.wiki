@@ -17,7 +17,7 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 
 #### August 2024
 - [August 20, 2024](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-August-20,-2024)
-- [August 6, 2024]
+- [August 6, 2024](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-August-6,-2024)
 
 #### June 2024
 - [June 25, 2024]
