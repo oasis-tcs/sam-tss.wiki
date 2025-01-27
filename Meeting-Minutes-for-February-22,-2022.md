@@ -19,7 +19,7 @@
 - Tim H moved, Judy F seconded. No objections, abstentions or comments. Agenda approved.
 
 #### Motion to approve Minutes
-- Minutes posted for [December 7, 2021] (https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-December-7,-2021)
+- Minutes posted for [December 7, 2021](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-December-7,-2021)
 - Greg S moved, Tim H seconded.  No objections, abstentions or comments. Minutes approved.
 
 #### Update on public review of Committee Specification 03 as candidate for OASIS Standard
