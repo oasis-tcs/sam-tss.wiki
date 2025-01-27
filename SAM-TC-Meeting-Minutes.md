@@ -4,7 +4,7 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 
 ## 2025
 #### January 2025 Meeting Minutes
-- 21 January, 2025
+- [21 January, 2025](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-January-21,-2025)
 
 <br>
 
