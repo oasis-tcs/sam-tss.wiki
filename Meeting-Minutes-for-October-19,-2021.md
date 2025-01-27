@@ -49,4 +49,4 @@
 - Tim H moved. Tim C & Greg S seconded. No objections, comments or abstentions. Meeting adjourned.
 
 #### Adjournment
-- Meeting Adjourned at 14:08 PM PDT
+- Meeting Adjourned at 2:08 PM PDT
