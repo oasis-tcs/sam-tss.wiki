@@ -20,8 +20,8 @@
 #### Motion to approve Agenda
 - Tim H moved, Jerry S & Tim C seconded. No objections, abstentions or comments. Agenda approved.
 
-#### Motion to approve Mintes
-- Minutes posted for [[https://wiki.oasis-open.org/sam/MeetingMinutes/24Aug2021|August 24, 2021]]
+#### Motion to approve Minutes
+- Minutes posted for [August 24, 2021](https://github.com/oasis-tcs/sam-tss/wiki/Minutes-posted-for-September-21,-2021)
 - Tim H moved, Tim C seconded.  No objections, abstentions or comments. Minutes approved.
 
 #### Threshold Sharing Scheme - CS02 published
