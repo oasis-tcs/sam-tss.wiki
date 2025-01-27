@@ -21,7 +21,7 @@
 - Tim C moved, Tony C seconded. No objections, abstentions or comments. Agenda approved.
 
 #### Motion to Approve Minutes
-- Minutes posted for [[https://wiki.oasis-open.org/sam/MeetingMinutes20230321|March 21, 2023]]
+- Minutes posted for [March 21, 2023](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-March-21,-2023)
 - Tim C moved, Judy F seconded.  No objections, abstentions or comments. Minutes approved.
 
 #### TC Work Items
