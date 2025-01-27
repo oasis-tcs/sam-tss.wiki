@@ -17,9 +17,6 @@
 - Call for late arrivals
 - Adjourn
 
-#### Roll Call
-- Attendance noted in KAVI
-
 #### Motion to approve Agenda
 - Tim H moved, Tim C seconded. No objections, abstentions or comments. Agenda approved.
 
