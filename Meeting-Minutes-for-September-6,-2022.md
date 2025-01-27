@@ -21,7 +21,7 @@
 - Tim H moved, Tim C seconded. No objections, abstentions or comments. Agenda approved.
 
 #### Motion to approve Minutes
-- Minutes posted for [[https://wiki.oasis-open.org/sam/MeetingMinutes20220726|July 26, 2022]]
+- Minutes posted for [July 26, 2022](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-July-26,-2022)
 - Tim C moved, Tim H seconded.  No objections, abstentions or comments. Minutes approved.
 
 #### TC Work Items
