@@ -19,7 +19,7 @@
 - Tim H moved, Greg S seconded. No objections, abstentions or comments. Agenda approved.
 
 #### Motion to approve Minutes
-- Minutes posted for [[https://wiki.oasis-open.org/sam/MeetingMinutes/4May2021|May 4, 2021]]
+- Minutes posted for [May 4, 2021](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-May-4,-2021)
 - Tim H moved, Jerry S seconded. No objections, abstentions or comments. Minutes approved.
 
 #### Threshold Sharing Scheme progression (CSD + PR)
