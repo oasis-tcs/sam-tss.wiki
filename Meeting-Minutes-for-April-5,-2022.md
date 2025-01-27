@@ -1,5 +1,5 @@
 #### Meeting commenced 2:00 PM PDT
-- Greg S taking minutes.
+- Tim C taking minutes.
 
 #### Roll Call
 - Roll call (Greg S) - quorum reached
