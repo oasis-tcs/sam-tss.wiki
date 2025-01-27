@@ -19,7 +19,7 @@
 - Bruce R moved,  Tim H seconded. No objections, abstentions or comments. Agenda approved.
 
 #### Motion to approve Minutes
-- Minutes posted for [[https://wiki.oasis-open.org/sam/MeetingMinutes/9Mar2021|March 9, 2021]]
+- Minutes posted for [March 9, 2021](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-March-9,-2021)
 - Tim H moved, Jerry S seconded. No objections, abstentions or comments. Minutes approved.
 
 #### Threshold Sharing WD update
