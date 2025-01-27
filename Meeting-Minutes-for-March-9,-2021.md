@@ -20,7 +20,7 @@
 - Tim H. moved,  Judith seconded. No objections, abstentions or comments. Agenda approved.
 
 #### Motion to approve Minutes
-- Minutes posted for [[https://wiki.oasis-open.org/sam/MeetingMinutes/17Nov2020|November 17, 2020]]
+- Minutes posted for [November 17, 2020](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-November-17,-2020)
 - Greg moved, Tim C. Seconded. No objections, abstentions or comments. Minutes approved.
 
 #### Update on Threshold Sharing Scheme WD
