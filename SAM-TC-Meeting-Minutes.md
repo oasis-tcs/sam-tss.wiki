@@ -90,7 +90,7 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
  
 ## 2021
 #### December 2021
-- [[MeetingMinutes/7Dec2021|December 7, 2021]]
+- [December 7, 2021](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-December-7,-2021)
 
 #### November 2021
 - [[MeetingMinutes/30Nov2021|November 30, 2021]]
