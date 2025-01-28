@@ -20,7 +20,7 @@
 - Tim H moved,  Gerald seconded. No objections, abstentions or comments. Agenda approved.
 
 #### Motion to approve Minutes
-- Minutes posted for [[https://wiki.oasis-open.org/sam/MeetingMinutes/20Oct2020|October 20, 2020]]
+- Minutes posted for [October 20, 2020](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-October-20,-2020)
 - Greg moved, Tony Seconded. No objections, abstentions or comments. Minutes approved.
 
 #### Continued discussion on Workproduct Format
