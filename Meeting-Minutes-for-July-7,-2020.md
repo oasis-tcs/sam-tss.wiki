@@ -22,7 +22,7 @@
 - Tim H moved,  Stefan seconded. No objections, comments or abstentions. Agenda approved.
 
 #### Motion to approve Minutes
-- Minutes posted for [June 23, 2020](https://www.oasis-open.org/apps/org/workgroup/sam/download.php/67379/SAM%20TC%20Minutes%20-%2023Jun2020%20(updated%20draft).docx)
+- Minutes posted for [June 23, 2020](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-June-23,-2020) [DOCX Link](https://www.oasis-open.org/apps/org/workgroup/sam/download.php/67379/SAM%20TC%20Minutes%20-%2023Jun2020%20(updated%20draft).docx)
 - Judith moved, Tim H seconded. No objections, comments or abstentions. Minutes approved.
 
 #### Regular Meeting Schedule
