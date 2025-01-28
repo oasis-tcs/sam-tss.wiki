@@ -13,17 +13,17 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 - [December 10, 2024](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-December-10,-2024) - [PDF](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72418&wg_id=f558f890-ed29-497a-a68c-018dc7d3f411)
 
 #### October 2024
-- [October 15, 2024](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-October-15,-2024)
+- [October 15, 2024](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-October-15,-2024) - [PDF](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72316&wg_id=f558f890-ed29-497a-a68c-018dc7d3f411)
 
 #### August 2024
-- [August 20, 2024](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-August-20,-2024)
-- [August 6, 2024](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-August-6,-2024)
+- [August 20, 2024](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-August-20,-2024) - [PDF](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72154&wg_id=f558f890-ed29-497a-a68c-018dc7d3f411)
+- [August 6, 2024](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-August-6,-2024) - [PDF](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72097&wg_id=f558f890-ed29-497a-a68c-018dc7d3f411)
 
 #### June 2024
-- [June 25, 2024](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-June-25,-2024)
+- [June 25, 2024](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-June-25,-2024) - [PDF](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72022&wg_id=f558f890-ed29-497a-a68c-018dc7d3f411)
 
 #### April 2024
-- [April 16, 2024](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-April-16,-2024)
+- [April 16, 2024](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-April-16,-2024) - [PDF](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71829&wg_id=f558f890-ed29-497a-a68c-018dc7d3f411)
 
 #### January 2024
 - [January 23, 2024](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-January-23,-2024)
