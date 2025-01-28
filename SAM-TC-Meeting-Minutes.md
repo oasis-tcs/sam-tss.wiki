@@ -4,13 +4,13 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 
 ## 2025
 #### January 2025 Meeting Minutes
-- [January 21, 2025](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-January-21,-2025)
+- [January 21, 2025](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-January-21,-2025) - [PDF](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72481&wg_id=f558f890-ed29-497a-a68c-018dc7d3f411)
 
 <br>
 
 ## 2024
 #### December 2024
-- [December 10, 2024](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-December-10,-2024)
+- [December 10, 2024](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-December-10,-2024) - [PDF](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72418&wg_id=f558f890-ed29-497a-a68c-018dc7d3f411)
 
 #### October 2024
 - [October 15, 2024](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-October-15,-2024)
