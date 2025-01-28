@@ -26,7 +26,7 @@
 - Judith moved, Tim H seconded. No objections, comments or abstentions. Minutes approved.
 
 #### Regular Meeting Schedule
-- Member timezone scan ballot set up running for two weeks at [[https://www.oasis-open.org/apps/org/workgroup/sam/ballot.php?id=3513|kavi]]
+- Member timezone scan ballot set up running for two weeks at [SAM Timezone Ballot](https://groups.oasis-open.org/higherlogic/ws/groups/f558f890-ed29-497a-a68c-018dc7d3f411/ballots/ballot?id=3513)
 - Move back extra week so PKCS11 not meeting same week
 
 #### SAM TC Wiki
