@@ -131,7 +131,7 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 - [[MeetingMinutes/20Oct2020|October 28, 2020]]
 
 #### July 2020
-- [[MeetingMinutes/28Jul2020|July 28, 2020]]
+- [July 28, 2020](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-July-28,-2020)
 - [July 7, 2020](https://github.com/oasis-tcs/sam-tss/wiki/Meeting-Minutes-for-July-7,-2020)
 
 #### June 2020
