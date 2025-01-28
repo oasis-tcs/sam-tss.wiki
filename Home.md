@@ -7,4 +7,4 @@
 - [Current Work Items](https://github.com/oasis-tcs/sam-tss/wiki/SAM-TC-Work-Items)
 
 ### SAM TC Meetings
-- [Meeting Minutes](https://github.com/oasis-tcs/sam-tss/wiki/SAM-TC-Meeting-Minutes) - Work in Progress
+- [Meeting Minutes](https://github.com/oasis-tcs/sam-tss/wiki/SAM-TC-Meeting-Minutes)
